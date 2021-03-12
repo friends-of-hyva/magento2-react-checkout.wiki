@@ -51,9 +51,9 @@ Done!
 
 As you can see above, the very first step is tailwindcss build process. It using the tailwindcss base file located at `src/reactapp/src/asset/css/tailwind.css`. In this build process, it will be basically doing the purge operation. The resulting file is located at `src/reactapp/public/tailwind.output.css`. This file is what we are using in the react app if you open it in the development mode.
 
-Next step is optimizing the `src/reactapp/public/tailwind.output.css` file. We are using the tool [csso-cli](https://www.npmjs.com/package/csso-cli) for that. Optimized css file can be found at `src/reactapp/public/styles.css`.
+Next step is optimizing the `src/reactapp/public/tailwind.output.css` file. We are using the tool [csso-cli](https://www.npmjs.com/package/csso-cli) for that. The Optimized css file can be found at `src/reactapp/public/styles.css`.
 
-Next, it will be creating the production build of the react app and the resulting file will be store in the location `../view/frontend/web/js/react-checkout.js`. This js file will be included in the DOM by the module and thus it will do the react magic in the page.
+Next, it will be creating the production build of the react app and the resulting file will be store in the location `src/view/frontend/web/js/react-checkout.js`. This js file will be included in the DOM by the module and thus it will do the react magic on the page.
 
 Finally, the optimized `src/reactapp/public/styles.css` file will be copied over to the location `src/view/frontend/web/css/styles.css`. This style file can be included in the page if in case you are using this module out of hyva. 
 
